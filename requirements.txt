@@ -1,0 +1,6 @@
+flask
+langchain
+langchain-core
+langchain-ibm
+ibm-watsonx-ai
+pydantic
